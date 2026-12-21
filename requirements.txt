@@ -1,0 +1,2 @@
+# ComfyUI manages its own Python dependencies.
+# Install dependencies using ComfyUI's requirements.txt after cloning upstream.
